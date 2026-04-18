@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصتي التعليمية</title>
+    <style>
+        /* تنسيقات عامة */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f4f7f6; }
+        header { background-color: #2c3e50; color: white; padding: 1rem; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; }
+        
+        /* الجزء الترحيبي */
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://placeholder.com'); 
+                height: 300px; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .hero button { background-color: #e74c3c; color: white; border: none; padding: 10px 20px; font-size: 18px; cursor: pointer; border-radius: 5px; }
+
+        /* قسم الكورسات */
+        .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 40px; }
+        .course-card { background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); overflow: hidden; text-align: center; transition: 0.3s; }
+        .course-card:hover { transform: translateY(-5px); }
+        .course-card img { width: 100%; height: 150px; object-fit: cover; }
+        .course-card h3 { padding: 10px; color: #2c3e50; }
+        .course-card p { padding: 0 10px 20px; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>أكاديمية التعلم</h1>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#">الدورات</a>
+            <a href="#">من نحن</a>
+            <a href="#">تسجيل الدخول</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>تعلم مهارات المستقبل اليوم</h2>
+        <p>انضم إلى أكثر من 10,000 طالب وبدأ رحلتك الآن</p>
+        <button>ابدأ التعلم مجاناً</button>
+    </div>
+
+    <h2 style="text-align: center; margin-top: 40px;">أحدث الكورسات</h2>
+
+    <section class="courses">
+        <!-- كورس 1 -->
+        <div class="course-card">
+            <img src="https://placeholder.com" alt="كورس برمجة">
+            <h3>أساسيات البرمجة</h3>
+            <p>تعلم لغة Python من الصفر حتى الاحتراف.</p>
+        </div>
+        <!-- كورس 2 -->
+        <div class="course-card">
+            <img src="https://placeholder.com" alt="كورس تصميم">
+            <h3>تصميم واجهات المستخدم</h3>
+            <p>إتقان أدوات Figma و Adobe XD.</p>
+        </div>
+        <!-- كورس 3 -->
+        <div class="course-card">
+            <img src="https://placeholder.com" alt="كورس تسويق">
+            <h3>التسويق الرقمي</h3>
+            <p>كيف تبني استراتيجية تسويق ناجحة.</p>
+        </div>
+    </section>
+
+</body>
+</html>
